@@ -1,0 +1,23 @@
+{
+  "total": 1937,
+  "shortTotal": 23,
+  "bySubject": {
+    "儿科": 438,
+    "基护": 474,
+    "内科": 573,
+    "外科": 452
+  },
+  "shortBySubject": {
+    "儿科": 10,
+    "基护": 0,
+    "内科": 13,
+    "外科": 0
+  },
+  "unparsed": {
+    "儿科": 1,
+    "基护": 0,
+    "内科": 3,
+    "外科": 0
+  },
+  "output": "C:\\Users\\jam15\\Documents\\Codex\\2026-06-30\\app\\outputs\\nursing-quiz-app"
+}
